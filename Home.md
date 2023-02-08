@@ -2,9 +2,9 @@ Welcome to the af2-plddt-contextualized wiki!
 
 # Correlation by size
 The following plots show correlation binned by number of sequences in each MSA and sequence lengths. 50 bins where used, evenly distributed over the input size ranges.
-x-axis: sequence length
-y-axis: number of sequences
-color axis: aggregation of correlations in bin
+- x-axis: sequence length
+- y-axis: number of sequences
+- color axis: aggregation of correlations in bin
 
 # 15k set
 ![UP000005640_9606_15k_msa_sizes_with_correlation_abs_mean](https://user-images.githubusercontent.com/38251948/217542466-d413e2c1-3664-475a-8757-ad10f386d7d9.png)
