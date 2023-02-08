@@ -6,7 +6,7 @@ The following plots show correlation binned by number of sequences in each MSA a
 - y-axis: number of sequences
 - color axis: aggregation of correlations in bin
 
-# 15k set
+## 15k set
 ![UP000005640_9606_15k_msa_sizes_with_correlation_abs_mean](https://user-images.githubusercontent.com/38251948/217542466-d413e2c1-3664-475a-8757-ad10f386d7d9.png)
 Mean of absolute correlations
 
@@ -22,7 +22,7 @@ Median of correlation
 ![UP000005640_9606_15k_msa_sizes_with_correlation_std](https://user-images.githubusercontent.com/38251948/217542487-62eeea0f-44b1-433d-888d-d2f8f7c93c1c.png)
 Std of correlation
 
-# 300 Spartans
+## 300 Spartans
 ![UP000005640_9606_300_Spartans_msa_sizes_with_correlation_abs_mean](https://user-images.githubusercontent.com/38251948/217542489-b3fa753d-506d-409d-97c7-429da2c44883.png)
 Mean of absolute correlation
 
